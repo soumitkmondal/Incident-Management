@@ -1,0 +1,4 @@
+ID,firstName,lastName,email,phoneNumber,creditCardNo,createdAt,createdBy,modifiedAt,modifiedBy
+1004155,Daniel,Watts,daniel.watts@demo.com,+39-555-123, ,2024-08-23T13:23:34.130Z,anonymous,2024-08-23T13:23:34.130Z,anonymous
+1004161,Stormy,Weathers,stormy.weathers@demo.com,+49-020-022, ,2024-08-23T13:23:34.130Z,anonymous,2024-08-23T13:23:34.130Z,anonymous
+1004100,Sunny,Sunshine,sunny.sunshine@demo.com,+49-555-789, ,2024-08-23T13:23:34.130Z,anonymous,2024-08-23T13:23:34.130Z,anonymous
